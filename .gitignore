@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Project: training data, generated artifacts, media, downloaded weights
+data/*
+!data/.gitkeep
+images/
+dataset_split/
+runs/
+models/
+*.mp4
+*.pt
+.DS_Store

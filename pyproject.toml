@@ -1,0 +1,20 @@
+[project]
+name = "chicken-recognizer"
+version = "0.1.0"
+description = "Identify individual chickens in video and overlay named boxes"
+readme = "README.md"
+authors = [
+    { email = "dennis@faucher.net" }
+]
+requires-python = ">=3.12.7"
+dependencies = [
+    "opencv-python>=4.8",
+    "ultralytics>=8.3",
+]
+
+[project.scripts]
+chicken-recognizer = "chicken_recognizer:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
