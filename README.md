@@ -4,6 +4,9 @@ Identifies individual chickens in video and draws a labeled box (with the chicke
 
 A pretrained YOLO detector finds "bird" boxes; each crop is then classified by a model you train on your own photos. Birds the classifier isn't confident about are left unboxed.
 
+<img width="863" height="488" alt="image" src="https://github.com/user-attachments/assets/cd742bad-1251-4ab3-bb3e-5eafdb34c1b9" />
+
+
 ## Setup (with [uv](https://docs.astral.sh/uv/))
 
 ```bash
